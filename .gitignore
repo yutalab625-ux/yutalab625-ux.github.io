@@ -1,4 +1,7 @@
-# Jekyll が自動で作るもの
+# Claude Code のプレビュー用の設定（公開しない）
+.claude/
+
+# 以前の Jekyll ブログが作っていたもの（念のため）
 _site/
 .jekyll-cache/
 .sass-cache/
