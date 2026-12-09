@@ -148,20 +148,21 @@
         </div>
       </article>
 
-      <!-- 猫のロボット（大会名や本当の名前が分かったら、robot-name と robot-desc を書き換える） -->
-      <article class="robot" id="cat-robot">
-        <button class="photo photo-tall" type="button" data-full="assets/img/cat-robot.jpg" data-caption="三毛猫ロボット">
-          <img src="assets/img/cat-robot.jpg" alt="三毛猫の顔と大きな耳がついたロボット" width="900" height="1200" loading="lazy">
+      <!-- ねこロボット「μν」（大会名を出したいときは、robot-meta の「ねこロボット」を大会名に書き換える） -->
+      <article class="robot" id="mu-nu">
+        <button class="photo photo-tall" type="button" data-full="assets/img/cat-robot.jpg" data-caption="ねこロボット「μν」">
+          <img src="assets/img/cat-robot.jpg" alt="ねこロボット「μν」：三毛猫の顔と大きな耳がついたロボット" width="900" height="1200" loading="lazy">
         </button>
         <div class="robot-text">
-          <h3 class="robot-name wb">三毛猫<wbr>ロボット</h3>
-          <p class="robot-desc wb">メカナムホイールで<wbr>全方向に動ける<wbr>ネコ型ロボット。<wbr>SOLIDWORKSで設計。</p>
+          <p class="robot-meta">ねこロボット</p>
+          <h3 class="robot-name robot-name-lg">μν</h3>
+          <p class="robot-desc wb">脚を伸ばして<wbr>段差を上る。<wbr>足回りは<wbr>メカナムホイール。</p>
           <div class="thumbs">
-            <button class="thumb" type="button" data-full="assets/img/cat-robot-cad1.jpg" data-caption="三毛猫ロボットのCAD">
-              <img src="assets/img/cat-robot-cad1.jpg" alt="三毛猫ロボットのCAD（SOLIDWORKS）" width="720" height="720" loading="lazy"><span>CAD</span>
+            <button class="thumb" type="button" data-full="assets/img/cat-robot-cad1.jpg" data-caption="μνのCAD（SOLIDWORKS）">
+              <img src="assets/img/cat-robot-cad1.jpg" alt="μνのCAD（SOLIDWORKS）" width="720" height="720" loading="lazy"><span>CAD</span>
             </button>
-            <button class="thumb" type="button" data-full="assets/img/cat-robot-cad2.jpg" data-caption="三毛猫ロボットのCAD：車体を上げたところ">
-              <img src="assets/img/cat-robot-cad2.jpg" alt="三毛猫ロボットのCAD：車体を上げたところ" width="720" height="720" loading="lazy"><span>CAD</span>
+            <button class="thumb" type="button" data-full="assets/img/cat-robot-cad2.jpg" data-caption="μνのCAD：脚を伸ばしたところ">
+              <img src="assets/img/cat-robot-cad2.jpg" alt="μνのCAD：脚を伸ばしたところ" width="720" height="720" loading="lazy"><span>CAD</span>
             </button>
           </div>
         </div>
@@ -170,56 +171,13 @@
     </div>
   </section>
 
-  <!-- ===== いま作っているロボット：ガブりん ===== -->
-  <section class="box gaburin reveal" id="gaburin" aria-labelledby="h-gaburin">
-    <div class="teeth" aria-hidden="true"></div>
-    <div class="gaburin-body">
-      <h2 class="label label-dark" id="h-gaburin">いま作っているロボット</h2>
-      <h3 class="gaburin-name">ガブりん</h3>
-      <p class="tagline wb">ボールを探して<wbr>6本の脚で<wbr>コースを歩き回り、<br class="pc">自分の判断で動く<wbr><strong>完全自律ロボット</strong></p>
-
-      <div class="morph">
-        <figure>
-          <img src="assets/img/gaburin-normal.png" alt="ガブりん：ふだんの姿" width="640" height="631" loading="lazy">
-          <figcaption>ふだん</figcaption>
-        </figure>
-        <span class="arrow" aria-hidden="true">›</span>
-        <figure>
-          <img src="assets/img/gaburin-open.png" alt="ガブりん：口を開いたところ" width="499" height="640" loading="lazy">
-          <figcaption class="shout wb">ボールを<wbr>見つけたら<wbr>豹変!!</figcaption>
-        </figure>
-        <span class="arrow" aria-hidden="true">›</span>
-        <figure>
-          <img src="assets/img/gaburin-swing.png" alt="ガブりん：クラブでスウィングするところ" width="625" height="640" loading="lazy">
-          <figcaption class="wb">秘伝のクラブで<wbr>スウィング!!</figcaption>
-        </figure>
-      </div>
-
-      <ul class="chips wb" aria-label="ガブりんの仕様">
-        <li><b>機体</b>生き物をモチーフにした設計</li>
-        <li><b>駆動</b>シリアルサーボモータ 22個</li>
-        <li><b>制御</b><span class="nw">Raspberry Pi 4（画像処理）・</span><wbr><span class="nw">Pico（モータ制御）</span></li>
-        <li><b>電装</b>目の発光色で<wbr>動作状態を表示</li>
-        <li><b>回路</b>専用基板 3枚（KiCad）</li>
-      </ul>
-
-      <ol class="steps wb" aria-label="競技の流れ">
-        <li><span>1</span>ボールを探す</li>
-        <li><span>2</span>ボールへ近づく</li>
-        <li><span>3</span>ラフ・バンカー・<wbr>ホールを検出</li>
-        <li><span>4</span>打つ方向を決める</li>
-        <li><span class="red">5</span>スウィング！</li>
-      </ol>
-    </div>
-    <div class="teeth teeth-bottom" aria-hidden="true"></div>
-  </section>
-
-  <!-- ===== PV ===== -->
-  <section class="box pv reveal" aria-labelledby="h-pv">
+  <!-- ===== いま作っているロボット：ガブりん（PV） ===== -->
+  <section class="box pv reveal" id="gaburin" aria-labelledby="h-gaburin">
     <div class="pv-text">
-      <h2 class="label" id="h-pv">PV</h2>
-      <p class="pv-title">ガブりんの<br class="pc">紹介映像</p>
-      <p class="note wb">ロボコンやまなし2027に向けて<wbr>製作中の「ガブりん」を、<wbr>25秒で紹介する映像です。</p>
+      <h2 class="label label-dark" id="h-gaburin">いま作っているロボット</h2>
+      <p class="pv-title">ガブりん</p>
+      <p class="pv-lead wb">ボールを探して<wbr>6本の脚で<wbr>コースを歩き回り、<wbr>自分の判断で動く<wbr><strong>完全自律ロボット</strong></p>
+      <p class="note wb">ロボコンやまなし2027に向けて<wbr>製作中です。</p>
     </div>
     <div class="pv-frame">
       <video src="assets/video/pv.mp4" poster="assets/img/pv-poster.jpg" controls playsinline preload="none" aria-label="ガブりんのPV"></video>

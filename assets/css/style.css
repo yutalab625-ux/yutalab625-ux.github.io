@@ -265,46 +265,10 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .robot-meta { font-size: 12.5px; font-weight: 700; line-height: 1.5; color: var(--label); }
 .robot-meta .badge { margin-left: 6px; }
 .robot-name { font-size: 26px; font-weight: 900; letter-spacing: .06em; line-height: 1.3; }
+.robot-name-lg { font-size: 36px; letter-spacing: .02em; line-height: 1.1; }   /* μν のような小さく見える文字の名前用 */
 .robot-desc { font-size: 13.5px; line-height: 1.75; margin-top: 2px; }
 .thumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .thumb { width: calc(50% - 4px); max-width: 96px; flex: none; aspect-ratio: 1; border-radius: 10px; background: #FFFFFF; box-shadow: inset 0 0 0 1.5px var(--line); }
-
-/* ---------- ガブりん（ポスターと同じ黄色と黒） ---------- */
-.gaburin { background: var(--yellow); border-color: var(--yellow); padding: 0; overflow: hidden; }
-.gaburin-body { padding: 14px 16px 18px; }
-.teeth {                       /* ポスターの「牙」のギザギザ */
-  height: 12px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12'%3E%3Cpath d='M0 0h18L9 12z' fill='%23141414'/%3E%3C/svg%3E") repeat-x;
-  background-size: 18px 12px;
-}
-.teeth-bottom { transform: rotate(180deg); }
-.gaburin-name { font-size: 40px; font-weight: 900; letter-spacing: .06em; line-height: 1.1; color: var(--ink-strong); margin-top: 2px; }
-.tagline { font-size: 14.5px; font-weight: 700; line-height: 1.7; margin-top: 8px; }
-.tagline strong { font-weight: 900; font-size: 1.12em; }
-br.pc { display: none; }
-
-.morph {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: end;
-  gap: 2px;
-  margin: 14px 0 8px;
-}
-.morph figure { text-align: center; }
-.morph img { width: 100%; max-height: 230px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(0, 0, 0, .2)); transition: transform .35s ease; }
-.morph figure:hover img { transform: translateY(-4px) rotate(-1.5deg); }
-.morph figcaption { font-size: 11.5px; font-weight: 900; line-height: 1.4; margin-top: 6px; }
-.morph .shout { color: var(--red); }
-.arrow { align-self: center; font-family: var(--font-en); font-size: 28px; font-weight: 700; color: var(--ink-strong); padding: 0 2px 30px; }
-
-.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.chips li { font-size: 12.5px; font-weight: 700; line-height: 1.5; background: #FFFFFF; border-radius: 8px; padding: 4px 10px 4px 4px; }
-.chips b { display: inline-block; background: var(--ink-strong); color: #FFFFFF; font-weight: 700; border-radius: 5px; padding: 0 7px; margin-right: 7px; }
-
-.steps { list-style: none; display: grid; gap: 8px; margin-top: 16px; }
-.steps li { display: flex; align-items: center; gap: 10px; font-size: 13.5px; font-weight: 900; line-height: 1.4; }
-.steps span { font-family: var(--font-en); font-size: 30px; font-weight: 700; line-height: 1; color: var(--ink-strong); min-width: 24px; }
-.steps span.red { color: var(--red); }
 
 /* ---------- シミュレーション ---------- */
 .sim-lead { font-size: 14px; font-weight: 900; }
@@ -330,9 +294,11 @@ br.pc { display: none; }
 .dots li { font-size: 13.5px; font-weight: 700; padding-left: 18px; position: relative; }
 .dots li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 9px; height: 9px; background: var(--ink-strong); border-radius: 2px; }
 
-/* ---------- PV ---------- */
-.pv-title { font-size: 22px; font-weight: 900; letter-spacing: .04em; line-height: 1.35; }
-.pv-text .note { margin: 4px 0 12px; }
+/* ---------- いま作っているロボット：ガブりん（PV） ---------- */
+.pv-title { font-size: 34px; font-weight: 900; letter-spacing: .06em; line-height: 1.2; color: var(--ink-strong); margin-top: 2px; }
+.pv-lead { font-size: 14.5px; font-weight: 700; line-height: 1.75; margin-top: 6px; }
+.pv-lead strong { font-weight: 900; background: linear-gradient(transparent 62%, var(--yellow) 62%); }
+.pv-text .note { margin: 6px 0 12px; }
 .pv-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; }
 .pv-frame video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
 .pv-play {                    /* 左下の黒い再生ボタン（タイトルの文字に重ならない位置） */
@@ -402,17 +368,15 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
   .tile { padding: 14px 16px 16px; }
   .tile .icon { display: block; }
   .tile dd { font-size: 14px; }
-  .steps { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
-  .steps li { flex-direction: column; align-items: flex-start; gap: 4px; font-size: 13px; }
   .decor-gear { width: 60px; top: 24px; left: 24px; }
   .decor-hex { width: 54px; top: 26px; right: 26px; }
   .decor-spark { width: 40px; top: 84px; right: 92px; }
   .sheet-head .script { font-size: 46px; }
   .title { font-size: 36px; }
-  .morph figcaption { font-size: 12.5px; }
   /* 横長の写真と縦長の写真が同じ高さになる幅の比（16:9 と 3:4 → 約 2.37 : 1） */
   .robot-list { grid-template-columns: minmax(0, 2.37fr) minmax(0, 1fr); gap: 20px; }
   .robot-name { font-size: 22px; }
+  .robot-name-lg { font-size: 30px; }
 }
 
 /* パソコン：2列の「1枚のカード」 */
@@ -428,11 +392,12 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
   .robots { padding: 16px 22px 22px; }
   .robot-list { gap: 28px; }
   .robot-name { font-size: 26px; }
+  .robot-name-lg { font-size: 36px; }
 
-  /* PV：左に説明、右に大きく動画 */
+  /* ガブりん：左に説明、右に大きくPV */
   .pv { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 28px; align-items: center; padding: 18px 18px 18px 22px; }
   .pv-text { align-self: start; }
-  .pv-title { font-size: 28px; margin-top: 6px; }
+  .pv-title { font-size: 44px; margin-top: 4px; }
   .pv-text .note { margin-bottom: 0; }
   .pv-play { left: 16px; bottom: 16px; font-size: 14px; }
 
@@ -454,14 +419,6 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
   .facts { gap: 12px; }
   .name { font-size: 36px; }
   .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-  .gaburin-body { padding: 20px 28px 24px; }
-  .gaburin-name { font-size: 52px; }
-  br.pc { display: inline; }
-  .morph { gap: 8px; margin: 18px 6% 10px; }
-  .morph img { max-height: 260px; }
-  .morph figcaption { font-size: 13.5px; }
-  .arrow { font-size: 40px; }
-  .chips li { font-size: 13px; }
 }
 
 /* 動きを減らす設定の人には動かさない */
@@ -469,5 +426,5 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
   html { scroll-behavior: auto; }
   html.js .reveal { opacity: 1; transform: none; transition: none; animation: none; }
   .decor-gear, .timeline li.now::before { animation: none; }
-  .morph img, .shot img, .photo img, .thumb img, .pv-play { transition: none; }
+  .shot img, .photo img, .thumb img, .pv-play { transition: none; }
 }
