@@ -1,0 +1,9 @@
+# Jekyll が自動で作るもの
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+
+# Windows の一時ファイル
+Thumbs.db
+desktop.ini

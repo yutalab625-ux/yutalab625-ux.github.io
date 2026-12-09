@@ -1,0 +1,25 @@
+# ===== ブログ全体の設定 =====
+# ここを書き換えたら、Commit → Push origin で反映されます（1〜2分かかります）。
+
+title: ロボコン製作ブログ
+description: 中学ロボコンから高専ロボコン、ロボコンやまなしまで。ロボットづくりの記録です。
+lang: ja
+timezone: Asia/Tokyo
+
+# GitHub Pages に組み込まれている標準テーマ
+theme: minima
+
+# 記事の日付の表示（例：2026年12月09日）
+minima:
+  date_format: "%Y年%m月%d日"
+
+# 上のメニューに出すページ
+header_pages:
+  - about.md
+
+# 記事のアドレスの形（例：/2026/12/09/robocon-yamanashi-2027.html）
+permalink: /:year/:month/:day/:title.html
+
+# サイトに含めないファイル
+exclude:
+  - README.md
