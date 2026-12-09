@@ -45,6 +45,21 @@ GitHub Pages（GitHub の無料のWebサイト機能）で公開している、*
 - スマホの写真は大きいので、横1200pxくらいに縮めてから入れます（1枚300KB以下が目安）。
 - ほかの人が写っていないか、写真の位置情報（GPS）が消えているかを確かめてください。
 
+## 名前で検索して出るようにする
+ページには、検索エンジン向けの情報（名前・読み方・ローマ字・所属・GitHub）を入れてあります。
+`robots.txt` と `sitemap.xml` は、「このページを見に来ていいよ」「ページはここにあるよ」と検索エンジンに伝えるファイルです。
+
+Google に早く見つけてもらうには、**Google Search Console** に登録します（無料）。
+1. https://search.google.com/search-console を開き、自分の Google アカウントでログインします。
+2. 「URL プレフィックス」に `https://yutalab625-ux.github.io/` を入れます。
+3. 確認方法で「HTML タグ」を選ぶと、`<meta name="google-site-verification" content="…">` という1行が出ます。
+4. その1行を `index.html` の「Google Search Console の確認コード」と書いたコメントの下に貼り、コミットして Push します。
+5. 公開されたら Search Console で「確認」を押します。
+6. 左の「サイトマップ」で `sitemap.xml` を送ります。「URL 検査」で `https://yutalab625-ux.github.io/` を調べ、「インデックス登録をリクエスト」を押します。
+
+検索結果に出るまでは、数日から数週間かかります。
+GitHub のプロフィールの「Website」欄にこのページのアドレスを入れておくと、見つかりやすくなります。
+
 ## 公開のしかた
 1. GitHub Desktop で、変えたファイルにチェックが入っていることを確かめ、左下に一言書いて **Commit to main** を押します。
 2. 上の **Push origin** を押します。1〜2分で https://yutalab625-ux.github.io に反映されます。
