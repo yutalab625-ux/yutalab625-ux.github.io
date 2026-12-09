@@ -225,6 +225,8 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .theme-title { font-size: 15.5px; font-weight: 900; line-height: 1.6; color: var(--ink-strong); }
 .theme .note { margin-top: 4px; }
 .research-events .timeline { margin-top: 8px; }
+.photo.research-photo { aspect-ratio: 4 / 3; margin-bottom: 16px; }
+.research-photo span { position: absolute; left: 0; top: 0; font-size: 11px; font-weight: 700; line-height: 1.6; color: #FFFFFF; background: var(--ink-strong); border-bottom-right-radius: 8px; padding: 1px 8px; }
 
 /* ---------- ロボコン歴 ---------- */
 .timeline { list-style: none; position: relative; margin-top: 4px; }
