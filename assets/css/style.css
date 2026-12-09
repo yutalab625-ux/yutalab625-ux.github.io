@@ -246,7 +246,6 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .message p:not(.script) { font-size: 14.5px; line-height: 1.95; }
 .message p + p { margin-top: 6px; }
 .message .script-sm { position: absolute; top: 8px; right: 16px; font-size: 30px; color: #CDBDA6; transform: rotate(-8deg); }
-.message .sign { align-self: flex-end; margin-top: auto; padding-top: 10px; font-size: 30px; color: #B5A593; transform: rotate(-5deg); }
 
 /* ---------- ロボット（μν・ぺろりん・ガブりん）：説明と写真を左右交互に「段々」に並べる ---------- */
 .feature { display: grid; gap: 14px; scroll-margin-top: 16px; }
@@ -310,8 +309,6 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .pv-play-icon { width: 32px; height: 32px; border-radius: 50%; background: var(--accent-light); display: grid; place-items: center; }
 .pv-play svg { width: 15px; height: 15px; margin-left: 2px; fill: var(--ink-strong); }
 
-/* ---------- 下 ---------- */
-.foot { text-align: center; font-family: var(--font-en); font-size: 11px; font-weight: 600; letter-spacing: .26em; color: var(--muted); padding-top: 8px; }
 
 /* ---------- 画像の拡大表示 ---------- */
 .viewer { border: 0; padding: 0; margin: auto; background: transparent; max-width: min(94vw, 1100px); overflow: visible; }
