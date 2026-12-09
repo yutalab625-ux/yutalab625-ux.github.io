@@ -203,6 +203,29 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
 .tags li { font-size: 12px; font-weight: 700; line-height: 1.5; background: #FFFFFF; border: 2px solid #E2D5C2; border-radius: 7px; padding: 1px 7px; }
 
+/* ---------- 第1部・第2部の区切り見出し（ロボコン／研究 2026） ---------- */
+.part-head { text-align: center; margin-top: 22px; scroll-margin-top: 16px; }
+.part-head .script { font-size: 34px; transform: rotate(-4deg); }
+.part-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  color: var(--ink-strong);
+}
+.part-title::before, .part-title::after { content: ""; flex: 1; height: 2.5px; border-radius: 2px; background: var(--line); }
+
+/* ---------- 研究（サクランボ自動選果システム） ---------- */
+.research-name { font-size: 25px; letter-spacing: .04em; line-height: 1.35; }
+.label a { color: inherit; }
+.theme { margin-top: 14px; padding: 12px 14px 14px; background: var(--cream); border-radius: 12px; }
+.theme-label { font-size: 12px; font-weight: 700; letter-spacing: .12em; color: var(--label); margin-bottom: 6px; }
+.theme-title { font-size: 15.5px; font-weight: 900; line-height: 1.6; color: var(--ink-strong); }
+.theme .note { margin-top: 4px; }
+.research-events .timeline { margin-top: 8px; }
+
 /* ---------- ロボコン歴 ---------- */
 .timeline { list-style: none; position: relative; margin-top: 4px; }
 .timeline::before {
@@ -367,8 +390,17 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
     grid-template-columns: repeat(12, minmax(0, 1fr));
   }
   .sheet > * { grid-column: 1 / -1; }
-  .history { grid-column: 1 / span 7; }
-  .message { grid-column: 8 / -1; }
+  /* ロボコン歴：点を横に並べた年表 */
+  .timeline-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; margin-top: 8px; }
+  .timeline-row::before { left: 8px; right: 8px; top: 11px; bottom: auto; border-left: 0; border-top: 2px dashed #DCCDB6; }
+  .timeline-row li { padding: 30px 0 0; }
+
+  /* 研究：左にテーマ、右に2026年の発表・展示 */
+  .feature.research { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 36px; align-items: start; padding: 18px 22px 22px; }
+  .research-name { font-size: 34px; }
+  .research-events { padding-top: 4px; }
+  .part-head .script { font-size: 40px; }
+  .part-title { font-size: 28px; }
   /* ロボット3つ：左に説明・右に写真 → 次は左右を入れかえる → また戻す（段々） */
   .feature { grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 28px; align-items: center; padding: 18px 18px 18px 22px; }
   .feature-text { align-self: start; padding-top: 4px; }
