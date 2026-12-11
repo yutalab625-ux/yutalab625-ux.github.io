@@ -40,10 +40,11 @@ if (viewer && typeof viewer.showModal === 'function') {
 }
 
 // --- PV：最初は大きな再生ボタンだけ見せ、押したら操作バーを出して再生 ---
-const pvFrame = document.querySelector('.pv-frame');
-if (pvFrame) {
+// （ガブりんのPV・ぺろりんのホールインワン動画の両方）
+document.querySelectorAll('.pv-frame').forEach((pvFrame) => {
   const video = pvFrame.querySelector('video');
   const playButton = pvFrame.querySelector('.pv-play');
+  if (!video || !playButton) return;
   video.controls = false;
   playButton.hidden = false;
   playButton.addEventListener('click', () => {
@@ -51,4 +52,4 @@ if (pvFrame) {
     video.controls = true;
     video.play().catch(() => { /* 再生できなかったときは操作バーから再生してもらう */ });
   });
-}
+});
