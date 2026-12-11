@@ -312,6 +312,12 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .pv-frame video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
 .clip-label { position: absolute; left: 0; top: 0; font-size: 12px; font-weight: 700; line-height: 1.6; color: #FFFFFF; background: var(--red); border-bottom-right-radius: 8px; padding: 2px 10px; pointer-events: none; }
 
+/* ぺろりん：動画の右に、表彰状と3Dモデルを2枚たてに並べる（動画と高さがそろう） */
+/*   スマホ：動画を横いっぱいに、その下に2枚を横に並べる */
+.media-pero { display: grid; gap: 8px; }
+.media-pero-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.media-pero-sub .thumb { width: 100%; aspect-ratio: 16 / 9; }
+
 /* ぺろりん：仕組みの説明 */
 .points { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
 .points li { font-size: 13px; line-height: 1.7; color: #5D5247; padding-left: 12px; border-left: 3px solid var(--accent-soft); }
@@ -418,6 +424,14 @@ html.js:not(.js-ready) .reveal { animation: show-anyway 0s 2.5s forwards; }
   .feature-mu .feature-text { align-self: center; }
   .feature-flip { grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr); padding: 18px 22px 18px 18px; }
   .feature-flip .feature-media { order: -1; }
+  /* ぺろりん：上の段に動画と名前、下の段に仕組みの説明を3つ横に並べる */
+  #perorin { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
+  #perorin .feature-text { align-self: center; padding-top: 0; }
+  .media-pero { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .media-pero-sub { grid-template-columns: none; grid-template-rows: 1fr 1fr; }
+  .media-pero-sub .thumb { height: 100%; min-height: 0; aspect-ratio: auto; }
+  .media-pero-sub .thumb img { position: absolute; inset: 0; }
+  #perorin .points { grid-column: 1 / -1; order: 1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 0; }
   .feature-mu { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }   /* 縦長の写真なので、写真側を少し細く */
   .pv-play { left: 16px; bottom: 16px; font-size: 14px; }
   .intro { grid-template-columns: 240px minmax(0, 1fr); padding: 8px 12px 4px; }
