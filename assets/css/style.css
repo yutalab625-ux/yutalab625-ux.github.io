@@ -186,12 +186,6 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .badge-win { background: var(--red); color: #FFFFFF; }
 .badge-now { background: var(--accent); color: #FFFFFF; }
 
-/* ---------- メッセージ ---------- */
-.message { display: flex; flex-direction: column; }
-.message > .label { align-self: flex-start; }
-.message p { font-size: 14.5px; line-height: 1.95; }
-.message p + p { margin-top: 6px; }
-
 /* ---------- ロボット（μν・ぺろりん・ガブりん）：説明と写真を左右交互に「段々」に並べる ---------- */
 .feature { display: grid; gap: 14px; scroll-margin-top: 16px; }
 .feature-name { font-size: 34px; font-weight: 700; line-height: 1.2; color: var(--ink-strong); margin-top: 2px; }
