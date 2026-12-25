@@ -136,6 +136,9 @@ dd { font-size: 15px; font-weight: 700; line-height: 1.6; }
 .tiles { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .tile { padding: 12px 12px 14px; }
 .tile dd { font-size: 13.5px; }
+.dots { list-style: none; }
+.dots li { position: relative; padding-left: 1em; }
+.dots li::before { content: "・"; position: absolute; left: 0; }
 .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
 .tags li { font-size: 12px; font-weight: 700; line-height: 1.5; background: #FFFFFF; border: 2px solid #E2D5C2; border-radius: 7px; padding: 1px 7px; }
 
